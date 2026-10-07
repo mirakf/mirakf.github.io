@@ -1,3 +1,28 @@
 .post-content p {
     text-align: justify;
 }
+/* Make post entry a flex column */
+.post-entry {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Title comes first */
+.post-entry .entry-header {
+    order: 1;
+}
+
+/* Image comes second */
+.post-entry .entry-cover {
+    order: 2;
+}
+
+/* Content comes third */
+.post-entry .entry-content {
+    order: 3;
+}
+
+/* Footer comes last */
+.post-entry .entry-footer {
+    order: 4;
+}

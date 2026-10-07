@@ -6,12 +6,26 @@
     <description>Recent content in Tags on Mira Kelly-Fair</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 07 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Conferences &amp; Publications</title>
+      <link>http://localhost:1313/tags/conferences--publications/</link>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/conferences--publications/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Reading &amp; Reviews</title>
+      <link>http://localhost:1313/tags/reading--reviews/</link>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/tags/reading--reviews/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Birding &amp; Whale Watching</title>
       <link>http://localhost:1313/tags/birding--whale-watching/</link>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/birding--whale-watching/</guid>
       <description></description>
     </item>
@@ -23,24 +37,10 @@
       <description></description>
     </item>
     <item>
-      <title>Reading &amp; Reviews</title>
-      <link>http://localhost:1313/tags/reading--reviews/</link>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/reading--reviews/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Research Updates</title>
       <link>http://localhost:1313/tags/research-updates/</link>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/research-updates/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Conferences &amp; Publications</title>
-      <link>http://localhost:1313/tags/conferences--publications/</link>
-      <pubDate>Fri, 15 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/conferences--publications/</guid>
       <description></description>
     </item>
   </channel>

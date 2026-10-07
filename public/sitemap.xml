@@ -2,25 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/tags/birding--whale-watching/</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <loc>http://localhost:1313/tags/conferences--publications/</loc>
+    <lastmod>2026-10-07T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-10-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-10-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/upcoming-pardee/</loc>
+    <lastmod>2026-10-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/reading--reviews/</loc>
+    <lastmod>2026-10-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/i-contain-multitudes-review/</loc>
+    <lastmod>2026-10-04T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/birding--whale-watching/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/birding-update-2026-10-01/</loc>
+    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/knitting-the-climate/</loc>
     <lastmod>2026-09-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/knitting-the-climate-2026/</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/reading--reviews/</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/sixth-extinction-review/</loc>
     <lastmod>2026-09-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/first-research-update/</loc>
@@ -29,20 +41,8 @@
     <loc>http://localhost:1313/tags/research-updates/</loc>
     <lastmod>2026-09-24T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/birding-update/</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-09-24T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/posts/groundtruth/</loc>
     <lastmod>2026-02-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/conferences--publications/</loc>
-    <lastmod>2024-11-15T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/cop29-reflection/</loc>
-    <lastmod>2024-11-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/archives/</loc>
   </url><url>

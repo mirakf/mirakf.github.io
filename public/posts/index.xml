@@ -6,21 +6,35 @@
     <description>Recent content in Field Notes on Mira Kelly-Fair</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 07 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Upcoming Presentation at Pardee Center on October 15, 2026</title>
+      <link>http://localhost:1313/posts/upcoming-pardee/</link>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/upcoming-pardee/</guid>
+      <description>Presenting at Pardee Center Fall Welcome Reception</description>
+    </item>
+    <item>
+      <title>Reading Notes: I Contain Multitudes by Ed Yong</title>
+      <link>http://localhost:1313/posts/i-contain-multitudes-review/</link>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/i-contain-multitudes-review/</guid>
+      <description>A review of I Contain Multitudes as a biogeography student</description>
+    </item>
+    <item>
+      <title>Sightings Report: Roslindale Urban Wilds, October 1, 2026</title>
+      <link>http://localhost:1313/posts/birding-update-2026-10-01/</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/birding-update-2026-10-01/</guid>
+      <description>Recent sightings from Roslindale Urban Wilds</description>
+    </item>
     <item>
       <title>Knitting the Climate: 2026 in Progress</title>
       <link>http://localhost:1313/posts/knitting-the-climate-2026/</link>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/knitting-the-climate-2026/</guid>
       <description>A running record of 2026 temperatures, one row at a time</description>
-    </item>
-    <item>
-      <title>Reading Notes: The Sixth Extinction</title>
-      <link>http://localhost:1313/posts/sixth-extinction-review/</link>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/sixth-extinction-review/</guid>
-      <description>A biogeographer reads Elizabeth Kolbert</description>
     </item>
     <item>
       <title>Research Update: [Title Here]</title>
@@ -30,25 +44,11 @@
       <description>Brief description of this update</description>
     </item>
     <item>
-      <title>Sightings Report: [Location, Date]</title>
-      <link>http://localhost:1313/posts/birding-update/</link>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/birding-update/</guid>
-      <description>Recent sightings from [location]</description>
-    </item>
-    <item>
       <title>Research Update: Groundtruthing in Belize</title>
       <link>http://localhost:1313/posts/groundtruth/</link>
       <pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/groundtruth/</guid>
       <description>Brief description of this update</description>
-    </item>
-    <item>
-      <title>Reflections from COP29</title>
-      <link>http://localhost:1313/posts/cop29-reflection/</link>
-      <pubDate>Fri, 15 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/cop29-reflection/</guid>
-      <description>Reflections on presenting at COP29 in Baku, Azerbaijan</description>
     </item>
   </channel>
 </rss>

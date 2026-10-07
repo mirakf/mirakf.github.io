@@ -12,7 +12,7 @@ description: "A running record of 2026 temperatures, one row at a time"
 
 showToc: true
 
-draft: false
+draft: true
 
 ---
 
