@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, Arial, sans-serif">
+  <rect width="1280" height="720" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="60" y="76" font-size="38" font-weight="700" fill="#0b2a3c">We mapped Belize's ecosystems every year, 2015&#8211;2026</text>
+
+  <!-- Map (replace gee_crop.png with your cropped screenshot) -->
+  <rect x="60" y="115" width="470" height="520" rx="12" fill="#eef2f4" stroke="#c9d6dc"/>
+  <image href="gee_crop.png" x="60" y="115" width="470" height="520" preserveAspectRatio="xMidYMid slice"/>
+  <text x="60" y="668" font-size="18" fill="#4a5b66">Change layer, 2017 vs. 2026</text>
+
+  <!-- ROW 1: the effort -->
+  <g id="effort">
+    <rect x="570" y="115" width="310" height="100" rx="12" fill="#e3f0f7"/>
+    <text x="590" y="188" font-size="64" font-weight="700" fill="#2a7ca8">26</text>
+    <text x="682" y="170" font-size="24" font-weight="600" fill="#0b2a3c">ecosystems</text>
+    <text x="682" y="198" font-size="24" font-weight="600" fill="#0b2a3c">mapped</text>
+
+    <rect x="910" y="115" width="310" height="100" rx="12" fill="#e3f0f7"/>
+    <text x="930" y="188" font-size="64" font-weight="700" fill="#2a7ca8">12</text>
+    <text x="1022" y="170" font-size="24" font-weight="600" fill="#0b2a3c">annual maps,</text>
+    <text x="1022" y="198" font-size="24" font-weight="600" fill="#0b2a3c">2015&#8211;2026</text>
+
+  </g>
+
+  <!-- ROW 2: the finding -->
+  <g id="finding">
+    <text x="570" y="300" font-size="24" font-weight="700" fill="#0b2a3c">What changed, 2017&#8211;2026 (net)</text>
+
+    <text x="570" y="378" font-size="72" font-weight="700" fill="#d1495b">1 in 110</text>
+    <text x="570" y="408" font-size="24" font-weight="600" fill="#0b2a3c">hectares of coastal forest</text>
+    <text x="570" y="434" font-size="20" fill="#4a5b66">mangrove + littoral</text>
+
+    <text x="910" y="378" font-size="72" font-weight="700" fill="#1f7f84">1 in 280</text>
+    <text x="910" y="408" font-size="24" font-weight="600" fill="#0b2a3c">hectares of inland forest</text>
+    <text x="910" y="434" font-size="20" fill="#4a5b66">wet, moist, dry, scrub, pine</text>
+
+    <text x="570" y="470" font-size="20" fill="#4a5b66">converted to agriculture, urban, or wasteland</text>
+  </g>
+
+  <!-- ROW 3: the contrast -->
+  <g id="contrast">
+    <rect x="570" y="505" width="650" height="130" rx="12" fill="#0b2a3c"/>
+    <text x="595" y="590" font-size="72" font-weight="700" fill="#ffffff">+30%</text>
+    <text x="800" y="590" font-size="60" font-weight="600" fill="#ffffff">Tourism</text>
+    <text x="800" y="622" font-size="20" fill="#cbd5e1">over half a million in 2025</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="570" y="668" font-size="14" fill="#6b7280">Forest change: net area converted, 2017&#8211;2026, Belize EcoDynamics Explorer. Tourism: stayover arrivals, [Belize Tourism Board, 2026].</text>
+</svg>

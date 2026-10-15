@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, Arial, sans-serif">
+  <rect width="1280" height="720" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="640" y="68" text-anchor="middle" font-size="40" font-weight="700" fill="#0b2a3c">Step one: what does nature supply?</text>
+  <text x="640" y="104" text-anchor="middle" font-size="24" fill="#4a5b66">28 services in four kinds</text>
+
+  <!-- ================= PROVISIONING ================= -->
+  <g id="provisioning" transform="translate(60,0)">
+    <rect x="0" y="240" width="275" height="372" rx="12" fill="#e6f3ec"/>
+    <rect x="0" y="130" width="275" height="100" rx="12" fill="#3a8f5c"/>
+    <!-- fish icon -->
+    <g fill="#ffffff">
+      <ellipse cx="38" cy="180" rx="20" ry="12"/>
+      <polygon points="54,180 72,167 72,193"/>
+    </g>
+    <circle cx="28" cy="177" r="2.5" fill="#3a8f5c"/>
+    <text x="88" y="172" font-size="28" font-weight="700" fill="#ffffff">Provisioning</text>
+    <text x="88" y="204" font-size="20" fill="#e6f3ec">11 services</text>
+    <g fill="#3a8f5c">
+      <circle cx="20" cy="269" r="4"/><circle cx="20" cy="301" r="4"/><circle cx="20" cy="333" r="4"/>
+      <circle cx="20" cy="365" r="4"/><circle cx="20" cy="397" r="4"/><circle cx="20" cy="429" r="4"/>
+      <circle cx="20" cy="461" r="4"/><circle cx="20" cy="493" r="4"/><circle cx="20" cy="525" r="4"/>
+      <circle cx="20" cy="557" r="4"/><circle cx="20" cy="589" r="4"/>
+    </g>
+    <g font-size="21" fill="#1f2937">
+      <text x="34" y="276">Freshwater</text>
+      <text x="34" y="308">Energy</text>
+      <text x="34" y="340">Medicinal resources</text>
+      <text x="34" y="372">Ornamental resources</text>
+      <text x="34" y="404">Timber</text>
+      <text x="34" y="436">Non-timber products</text>
+      <text x="34" y="468">Food</text>
+      <text x="34" y="500">Lobster</text>
+      <text x="34" y="532">Conch</text>
+      <text x="34" y="564">Reefstock</text>
+      <text x="34" y="596">Other/mixed catch</text>
+    </g>
+  </g>
+
+  <!-- ================= REGULATING ================= -->
+  <g id="regulating" transform="translate(355,0)">
+    <rect x="0" y="240" width="275" height="308" rx="12" fill="#e3f0f7"/>
+    <rect x="0" y="130" width="275" height="100" rx="12" fill="#2a7ca8"/>
+    <!-- thermometer icon -->
+    <rect x="40" y="153" width="10" height="36" rx="5" fill="#ffffff"/>
+    <circle cx="45" cy="195" r="10" fill="#ffffff"/>
+    <rect x="43" y="167" width="4" height="28" fill="#2a7ca8"/>
+    <text x="88" y="172" font-size="28" font-weight="700" fill="#ffffff">Regulating</text>
+    <text x="88" y="204" font-size="20" fill="#e3f0f7">9 services</text>
+    <g fill="#2a7ca8">
+      <circle cx="20" cy="269" r="4"/><circle cx="20" cy="301" r="4"/><circle cx="20" cy="333" r="4"/>
+      <circle cx="20" cy="365" r="4"/><circle cx="20" cy="397" r="4"/><circle cx="20" cy="429" r="4"/>
+      <circle cx="20" cy="461" r="4"/><circle cx="20" cy="493" r="4"/><circle cx="20" cy="525" r="4"/>
+    </g>
+    <g font-size="21" fill="#1f2937">
+      <text x="34" y="276">Carbon sequestration</text>
+      <text x="34" y="308">Water quality</text>
+      <text x="34" y="340">Soil quality</text>
+      <text x="34" y="372">Flood/drought control</text>
+      <text x="34" y="404">UV protection</text>
+      <text x="34" y="436">Air quality</text>
+      <text x="34" y="468">Air temperature control</text>
+      <text x="34" y="500">Wave attenuation</text>
+      <text x="34" y="532">Waste decomposition</text>
+    </g>
+  </g>
+
+  <!-- ================= SUPPORTING ================= -->
+  <g id="supporting" transform="translate(650,0)">
+    <rect x="0" y="240" width="275" height="170" rx="12" fill="#f0e8f5"/>
+    <rect x="0" y="130" width="275" height="100" rx="12" fill="#8a5aa8"/>
+    <!-- tree icon -->
+    <g fill="#ffffff">
+      <circle cx="45" cy="167" r="17"/><circle cx="32" cy="179" r="12"/><circle cx="58" cy="179" r="12"/>
+      <rect x="41" y="183" width="8" height="18"/>
+    </g>
+    <text x="88" y="172" font-size="28" font-weight="700" fill="#ffffff">Supporting</text>
+    <text x="88" y="204" font-size="20" fill="#f0e8f5">4 services</text>
+    <g fill="#8a5aa8">
+      <circle cx="20" cy="269" r="4"/><circle cx="20" cy="323" r="4"/>
+      <circle cx="20" cy="355" r="4"/><circle cx="20" cy="387" r="4"/>
+    </g>
+    <g font-size="21" fill="#1f2937">
+      <text x="34" y="276">Biodiversity &amp;</text>
+      <text x="34" y="298">trophic complexity</text>
+      <text x="34" y="330">Nursery habitat</text>
+      <text x="34" y="362">Pollination</text>
+      <text x="34" y="394">Pest control</text>
+    </g>
+  </g>
+
+  <!-- ================= CULTURAL ================= -->
+  <g id="cultural" transform="translate(945,0)">
+    <rect x="0" y="240" width="275" height="148" rx="12" fill="#fbeede"/>
+    <rect x="0" y="130" width="275" height="100" rx="12" fill="#d17b3a"/>
+    <!-- pine icon -->
+    <g fill="#ffffff">
+      <polygon points="35,153 21,183 49,183"/>
+      <polygon points="35,167 18,197 52,197"/>
+      <rect x="31" y="197" width="8" height="8"/>
+      <polygon points="60,165 51,188 69,188"/>
+      <polygon points="60,175 49,200 71,200"/>
+      <rect x="56" y="200" width="7" height="6"/>
+    </g>
+    <text x="88" y="172" font-size="28" font-weight="700" fill="#ffffff">Cultural</text>
+    <text x="88" y="204" font-size="20" fill="#fbeede">4 services</text>
+    <g fill="#d17b3a">
+      <circle cx="20" cy="269" r="4"/><circle cx="20" cy="301" r="4"/>
+      <circle cx="20" cy="333" r="4"/><circle cx="20" cy="365" r="4"/>
+    </g>
+    <g font-size="21" fill="#1f2937">
+      <text x="34" y="276">Tourism</text>
+      <text x="34" y="308">Wildlife viewing</text>
+      <text x="34" y="340">General recreation</text>
+      <text x="34" y="372">Coral-based recreation</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="60" y="690" font-size="22" fill="#4a5b66">Each service is rated Very Low to Very High for 16 ecosystems.</text>
+</svg>

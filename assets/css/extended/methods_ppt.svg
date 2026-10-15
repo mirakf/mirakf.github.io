@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+    <path id="hdr"  d="M0,32 V8 Q0,0 8,0 H136 Q144,0 144,8 V32 Z"/>
+    <path id="hdr2" d="M0,44 V8 Q0,0 8,0 H136 Q144,0 144,8 V44 Z"/>
+  </defs>
+
+  <rect width="1280" height="720" fill="#ffffff"/>
+
+  <text x="640" y="72" text-anchor="middle" font-size="32" font-weight="700" fill="#0b2a3c">Methods: from literature to a fuzzy-ready database</text>
+
+  <!-- ============ BRACKET CONNECTORS (elbow style, 56 px gaps) ============ -->
+  <!-- To remove the little triangles, delete: marker-end="url(#arrow)" -->
+  <g fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)">
+    <!-- col 0 -> Defined Goal -->
+    <path d="M156,267 H178 Q184,267 184,273 V384 Q184,390 190,390 H209"/>
+    <path d="M156,512 H178 Q184,512 184,506 V396 Q184,390 190,390 H209"/>
+    <!-- Defined Goal -> col 2 -->
+    <path d="M356,390 H378 Q384,390 384,384 V263 Q384,257 390,257 H409"/>
+    <path d="M356,390 H378 Q384,390 384,396 V516 Q384,522 390,522 H409"/>
+    <!-- col 2 -> AI Synthesis -->
+    <path d="M556,257 H578 Q584,257 584,263 V384 Q584,390 590,390 H609"/>
+    <path d="M556,522 H578 Q584,522 584,516 V396 Q584,390 590,390 H609"/>
+  </g>
+
+  <!-- ============ STRAIGHT ARROWS (26 px gaps) ============ -->
+  <g fill="none" stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)">
+    <path d="M756,390 H779"/>
+    <path d="M926,390 H949"/>
+    <path d="M1096,390 H1119"/>
+  </g>
+
+  <!-- ================= 1a. LITERATURE BASE ================= -->
+  <g transform="translate(12,175)">
+    <rect width="144" height="185" rx="8" fill="#f8f9fa"/>
+    <use href="#hdr" fill="#e9ecef"/>
+    <rect width="144" height="185" rx="8" fill="none" stroke="#adb5bd" stroke-width="1.5"/>
+    <text x="72" y="21" text-anchor="middle" font-size="10.5" font-weight="700" fill="#495057">LITERATURE BASE</text>
+    <text text-anchor="middle" font-size="12.5" font-weight="700" fill="#212529">
+      <tspan x="72" y="56">Daily's</tspan>
+      <tspan x="72" y="73">"Nature's Services"</tspan>
+    </text>
+    <text font-size="11.5" fill="#374151">
+      <tspan x="12" y="102">• Foundational text</tspan>
+      <tspan x="20" y="117">(1997)</tspan>
+      <tspan x="12" y="137">• Broad structural</tspan>
+      <tspan x="20" y="152">reference</tspan>
+    </text>
+  </g>
+
+  <!-- ================= 1b. COASTAL NBS FOCUS ================= -->
+  <g transform="translate(12,420)">
+    <rect width="144" height="185" rx="8" fill="#f5f9ff"/>
+    <use href="#hdr" fill="#dbeafe"/>
+    <rect width="144" height="185" rx="8" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+    <text x="72" y="21" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">COASTAL NBS FOCUS</text>
+    <text text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">
+      <tspan x="72" y="56">MIMES</tspan>
+      <tspan x="72" y="73">Collaboration</tspan>
+    </text>
+    <text font-size="11.5" fill="#374151">
+      <tspan x="12" y="102">• Partnered with</tspan>
+      <tspan x="20" y="117">Dr. Kaufman's Lab</tspan>
+      <tspan x="12" y="137">• Highlighted 10 key</tspan>
+      <tspan x="20" y="152">coastal services</tspan>
+    </text>
+  </g>
+
+  <!-- ================= 2. DEFINED GOAL ================= -->
+  <g transform="translate(212,310)">
+    <rect width="144" height="160" rx="8" fill="#eff6ff"/>
+    <use href="#hdr" fill="#bfdbfe"/>
+    <rect width="144" height="160" rx="8" fill="none" stroke="#3b82f6" stroke-width="2"/>
+    <text x="72" y="21" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">DEFINED GOAL</text>
+    <text text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">
+      <tspan x="72" y="56">28 Target</tspan>
+      <tspan x="72" y="73">Ecosystem Services</tspan>
+    </text>
+    <text text-anchor="middle" font-size="11.5" fill="#374151">
+      <tspan x="72" y="102">Identified for analysis</tspan>
+      <tspan x="72" y="117">across Belizean</tspan>
+      <tspan x="72" y="132">ecosystems</tspan>
+    </text>
+  </g>
+
+  <!-- ================= 3a. SPATIAL STRUCTURING ================= -->
+  <g transform="translate(412,135)">
+    <rect width="144" height="245" rx="8" fill="#f0fdf4"/>
+    <use href="#hdr" fill="#d1fae5"/>
+    <rect width="144" height="245" rx="8" fill="none" stroke="#6ee7b7" stroke-width="1.5"/>
+    <text x="72" y="21" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">SPATIAL STRUCTURING</text>
+    <text text-anchor="middle" font-size="12.5" font-weight="700" fill="#14532d">
+      <tspan x="72" y="56">Ecosystem Collapsing</tspan>
+      <tspan x="72" y="73">(25 to 16)</tspan>
+    </text>
+    <text font-size="11.5" fill="#374151">
+      <tspan x="12" y="102">• Combined Lowland &amp;</tspan>
+      <tspan x="20" y="117">Submontane classes</tspan>
+      <tspan x="20" y="132">(negligible variance</tspan>
+      <tspan x="20" y="147">except medicinal)</tspan>
+      <tspan x="12" y="170">• Collapsed Steep &amp;</tspan>
+      <tspan x="20" y="185">Non-Steep (steepness</tspan>
+      <tspan x="20" y="200">deferred to fuzzy</tspan>
+      <tspan x="20" y="215">database rules)</tspan>
+    </text>
+  </g>
+
+  <!-- ================= 3b. FRAMEWORK DESIGN ================= -->
+  <g transform="translate(412,400)">
+    <rect width="144" height="245" rx="8" fill="#fff5f9"/>
+    <use href="#hdr" fill="#fce7f3"/>
+    <rect width="144" height="245" rx="8" fill="none" stroke="#f9a8d4" stroke-width="1.5"/>
+    <text x="72" y="21" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9d174d">FRAMEWORK DESIGN</text>
+    <text text-anchor="middle" font-size="12.5" font-weight="700" fill="#831843">
+      <tspan x="72" y="56">Trapezoidal</tspan>
+      <tspan x="72" y="73">Qualitative Scaling</tspan>
+    </text>
+    <text font-size="11.5" fill="#374151">
+      <tspan x="12" y="102">• Systematic ratings</tspan>
+      <tspan x="20" y="117">(Very High, High,</tspan>
+      <tspan x="20" y="132">Moderate, Low,</tspan>
+      <tspan x="20" y="147">Very Low)</tspan>
+      <tspan x="12" y="170">• Scale defined via</tspan>
+      <tspan x="20" y="185">trapezoidal</tspan>
+      <tspan x="20" y="200">membership functions</tspan>
+      <tspan x="20" y="215">to capture uncertainty</tspan>
+      <tspan x="20" y="230">&amp; gradation</tspan>
+    </text>
+  </g>
+
+  <!-- ================= 4. AI SYNTHESIS ================= -->
+  <g transform="translate(612,283)">
+    <rect width="144" height="215" rx="8" fill="#faf5ff"/>
+    <use href="#hdr" fill="#ede9fe"/>
+    <rect width="144" height="215" rx="8" fill="none" stroke="#c4b5fd" stroke-width="1.5"/>
+    <text x="72" y="21" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6d28d9">AI SYNTHESIS</text>
+    <text x="72" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="#6d28d9">(Claude 4.6 Sonnet)</text>
+    <text text-anchor="middle" font-size="12.5" font-weight="700" fill="#581c87">
+      <tspan x="72" y="72">Preliminary</tspan>
+      <tspan x="72" y="89">Literature &amp;</tspan>
+      <tspan x="72" y="106">Valuation Drafts</tspan>
+    </text>
+    <text text-anchor="middle" font-size="11.5" fill="#374151">
+      <tspan x="72" y="132">Prompted AI for</tspan>
+      <tspan x="72" y="147">qualitative templates,</tspan>
+      <tspan x="72" y="162">candidate references,</tspan>
+      <tspan x="72" y="177">and initial valuations</tspan>
+    </text>
+  </g>
+
+  <!-- ================= 5. EXPERT HUMAN REFINEMENT ================= -->
+  <g transform="translate(782,283)">
+    <rect width="144" height="215" rx="8" fill="#fffbeb"/>
+    <use href="#hdr2" fill="#fde8c8"/>
+    <rect width="144" height="215" rx="8" fill="none" stroke="#fcd34d" stroke-width="1.5"/>
+    <text text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">
+      <tspan x="72" y="19">EXPERT HUMAN</tspan>
+      <tspan x="72" y="34">REFINEMENT</tspan>
+    </text>
+    <text text-anchor="middle" font-size="12.5" font-weight="700" fill="#78350f">
+      <tspan x="72" y="68">Rigorous</tspan>
+      <tspan x="72" y="85">Validation &amp;</tspan>
+      <tspan x="72" y="102">Writing</tspan>
+    </text>
+    <text text-anchor="middle" font-size="11.5" fill="#374151">
+      <tspan x="72" y="128">Fact-checked all data,</tspan>
+      <tspan x="72" y="143">expanded/corrected</tspan>
+      <tspan x="72" y="158">literature pool,</tspan>
+      <tspan x="72" y="173">adjusted valuation</tspan>
+      <tspan x="72" y="188">scales, and hand-wrote</tspan>
+      <tspan x="72" y="203">final documentation</tspan>
+    </text>
+  </g>
+
+  <!-- ================= 6. STUDY OUTCOME ================= -->
+  <g transform="translate(952,310)">
+    <rect width="144" height="160" rx="8" fill="#f0f9ff"/>
+    <use href="#hdr" fill="#e0f2fe"/>
+    <rect width="144" height="160" rx="8" fill="none" stroke="#7dd3fc" stroke-width="1.5"/>
+    <text x="72" y="21" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0369a1">STUDY OUTCOME</text>
+    <text text-anchor="middle" font-size="12.5" font-weight="700" fill="#0c4a6e">
+      <tspan x="72" y="56">Standardized</tspan>
+      <tspan x="72" y="73">Qualitative Database</tspan>
+    </text>
+    <text text-anchor="middle" font-size="11.5" fill="#374151">
+      <tspan x="72" y="102">Clean, literature-</tspan>
+      <tspan x="72" y="117">supported input values</tspan>
+      <tspan x="72" y="132">for spatial modeling</tspan>
+    </text>
+  </g>
+
+  <!-- ================= 7. UPCOMING IMPLEMENTATION ================= -->
+  <g transform="translate(1122,259)">
+    <rect width="144" height="262" rx="8" fill="#0f2a43"/>
+    <use href="#hdr2" fill="#17405f"/>
+    <text text-anchor="middle" font-size="10.5" font-weight="700" fill="#7dd3fc">
+      <tspan x="72" y="19">UPCOMING</tspan>
+      <tspan x="72" y="34">IMPLEMENTATION</tspan>
+    </text>
+    <text text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">
+      <tspan x="72" y="72">Fuzzy Inference</tspan>
+      <tspan x="72" y="89">Database for</tspan>
+      <tspan x="72" y="106">Landscape Metrics</tspan>
+    </text>
+    <text text-anchor="middle" font-size="11.5" fill="#cbd5e1">
+      <tspan x="72" y="135">Integrates remote</tspan>
+      <tspan x="72" y="150">sensing, empirical</tspan>
+      <tspan x="72" y="165">values, and expert</tspan>
+      <tspan x="72" y="180">rules for spatially</tspan>
+      <tspan x="72" y="195">explicit assessments</tspan>
+      <tspan x="72" y="210">for Nature-based</tspan>
+      <tspan x="72" y="225">Solutions (NbS)</tspan>
+    </text>
+  </g>
+</svg>

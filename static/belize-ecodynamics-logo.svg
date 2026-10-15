@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" 
+     viewBox="0 0 400 50" 
+     width="400" 
+     height="50">
+  
+  <!-- Background -->
+  <rect width="400" height="50" fill="transparent"/>
+  
+  <!-- Globe Circle -->
+  <circle cx="25" cy="25" r="20" 
+          fill="#2d6a4f"/>
+  
+  <!-- Globe Grid Lines -->
+  <ellipse cx="25" cy="25" rx="10" ry="20" 
+           fill="none" stroke="#f0f7f0" 
+           stroke-width="1"/>
+  <line x1="5" y1="25" x2="45" y2="25" 
+        stroke="#f0f7f0" stroke-width="1"/>
+  <line x1="25" y1="5" x2="25" y2="45" 
+        stroke="#f0f7f0" stroke-width="1"/>
+  <ellipse cx="25" cy="25" rx="20" ry="20" 
+           fill="none" stroke="#f0f7f0" 
+           stroke-width="1.5"/>
+  
+  <!-- Small Map Pin -->
+  <circle cx="25" cy="18" r="3" 
+          fill="#f4a100"/>
+  <line x1="25" y1="21" x2="25" y2="26" 
+        stroke="#f4a100" stroke-width="1.5"/>
+
+  <!-- Divider Line -->
+  <line x1="52" y1="8" x2="52" y2="42" 
+        stroke="#2d6a4f" stroke-width="1.5"/>
+
+  <!-- Main Title Text -->
+  <text x="62" y="20" 
+        font-family="-apple-system, BlinkMacSystemFont, 
+        Segoe UI, Roboto, sans-serif" 
+        font-size="16" 
+        font-weight="bold" 
+        fill="#2d6a4f">
+    Belize EcoDynamics Explorer
+  </text>
+
+  <!-- Subtitle Text -->
+  <text x="63" y="36" 
+        font-family="-apple-system, BlinkMacSystemFont, 
+        Segoe UI, Roboto, sans-serif" 
+        font-size="10" 
+        fill="#666666"
+        letter-spacing="1">
+    ANNUAL ECOSYSTEM MAPPING · 2015–2026
+  </text>
+
+  <!-- Accent Line Under Title -->
+  <line x1="62" y1="23" x2="370" y2="23" 
+        stroke="#f0f7f0" stroke-width="1"/>
+
+</svg>

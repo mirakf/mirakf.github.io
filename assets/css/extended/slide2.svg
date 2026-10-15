@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri, Arial, sans-serif">
+  <defs>
+    <clipPath id="clipA"><rect x="60"  y="120" width="360" height="250" rx="12"/></clipPath>
+    <clipPath id="clipB"><rect x="460" y="120" width="360" height="250" rx="12"/></clipPath>
+
+    <!-- one tree, trunk base sits at y = 30 from the <use> origin -->
+    <g id="tree">
+      <rect x="-4" y="0" width="8" height="30" fill="#6b4a2f"/>
+      <circle cx="0"   cy="-18" r="26" fill="#2f7a4a"/>
+      <circle cx="-16" cy="-6"  r="18" fill="#3f8f5a"/>
+      <circle cx="16"  cy="-6"  r="18" fill="#3f8f5a"/>
+    </g>
+  </defs>
+
+  <rect width="1280" height="720" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="640" y="72" text-anchor="middle" font-size="40" font-weight="700" fill="#0b2a3c">Visitors come for nature, and nature is changing</text>
+
+  <!-- ============ BEAT 1: PHOTO ============ -->
+  <g id="beat1">
+    <g clip-path="url(#clipA)">
+      <rect x="60" y="120" width="360" height="250" fill="#eef2f4"/>
+      <!-- To use a photo, delete the placeholder text below and un-comment this line: -->
+      <!-- <image href="belize_photo.jpg" x="60" y="120" width="360" height="250" preserveAspectRatio="xMidYMid slice"/> -->
+<image href="file:///C:/Users/Mira/Downloads/Monkey-River-tour-boat-2.jpg" x="60" y="120" width="360" height="250" preserveAspectRatio="xMidYMid slice"/>
+    </g>
+    <rect x="60" y="120" width="360" height="250" rx="12" fill="none" stroke="#c9d6dc" stroke-width="2" stroke-dasharray="8 6"/>
+    <circle cx="82" cy="142" r="18" fill="#0b2a3c"/>
+    <text x="82" y="149" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">1</text>
+    <text font-size="28" font-weight="700" fill="#0b2a3c">
+      <tspan x="60" y="414">Visitors come</tspan>
+      <tspan x="60" y="446">for nature</tspan>
+    </text>
+    <text font-size="20" fill="#4a5b66">
+      <tspan x="60" y="482">Reefs, rainforest,</tspan>
+      <tspan x="60" y="507">and Maya sites</tspan>
+    </text>
+  </g>
+
+  <!-- ============ BEAT 2: BEFORE / AFTER ============ -->
+  <g id="beat2">
+    <g clip-path="url(#clipB)">
+      <rect x="460" y="120" width="360" height="250" fill="#eaf3f6"/>
+      <!-- ground -->
+      <rect x="460" y="300" width="180" height="70" fill="#7fb38a"/>
+      <rect x="640" y="300" width="180" height="70" fill="#d9d2bd"/>
+      <!-- before: forest -->
+      <use href="#tree" x="495" y="270"/>
+      <use href="#tree" x="550" y="270"/>
+      <use href="#tree" x="605" y="270"/>
+      <!-- after: one tree + buildings -->
+      <use href="#tree" x="668" y="270"/>
+      <rect x="708" y="235" width="56" height="65" fill="#b7b0a0"/>
+      <rect x="722" y="250" width="12" height="12" fill="#eaf3f6"/>
+      <rect x="742" y="250" width="12" height="12" fill="#eaf3f6"/>
+      <rect x="722" y="272" width="12" height="12" fill="#eaf3f6"/>
+      <rect x="742" y="272" width="12" height="12" fill="#eaf3f6"/>
+      <rect x="772" y="255" width="40" height="45" fill="#9aa5ad"/>
+      <rect x="781" y="266" width="9" height="9" fill="#eaf3f6"/>
+      <rect x="796" y="266" width="9" height="9" fill="#eaf3f6"/>
+      <!-- divider -->
+      <path d="M640,120 V370" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 6"/>
+    </g>
+    <rect x="460" y="120" width="360" height="250" rx="12" fill="none" stroke="#c9d6dc" stroke-width="2"/>
+    <text x="555" y="150" text-anchor="middle" font-size="18" font-weight="700" fill="#374151">Before</text>
+    <text x="730" y="150" text-anchor="middle" font-size="18" font-weight="700" fill="#374151">After</text>
+    <circle cx="482" cy="142" r="18" fill="#0b2a3c"/>
+    <text x="482" y="149" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">2</text>
+    <text font-size="28" font-weight="700" fill="#0b2a3c">
+      <tspan x="460" y="414">As tourism grows,</tspan>
+      <tspan x="460" y="446">nature shrinks</tspan>
+    </text>
+    <text font-size="20" fill="#4a5b66">
+      <tspan x="460" y="482">Forest and coast are converted</tspan>
+      <tspan x="460" y="507">to agriculture and development</tspan>
+    </text>
+  </g>
+
+  <!-- ============ BEAT 3: SUPPLY-DEMAND GAP ============ -->
+  <g id="beat3">
+    <rect x="860" y="120" width="360" height="250" rx="12" fill="#ffffff" stroke="#c9d6dc" stroke-width="2"/>
+    <!-- axes -->
+    <path d="M885,350 H1200 M885,350 V140" stroke="#9ca3af" stroke-width="2" fill="none"/>
+    <!-- gap -->
+    <path id="gap" d="M895,185 C975,192 1075,225 1190,248 L1190,264 C1075,282 975,315 895,325 Z" fill="#cfe9ea"/>
+    <!-- supply (falling) -->
+    <path id="supply" d="M895,185 C975,192 1075,225 1190,248" fill="none" stroke="#38aaac" stroke-width="6" stroke-linecap="round"/>
+    <!-- demand (rising) -->
+    <path id="demand" d="M895,325 C975,315 1075,282 1190,264" fill="none" stroke="#40498e" stroke-width="6" stroke-linecap="round"/>
+    <text x="1000" y="178" font-size="22" font-weight="700" fill="#1f7f84">Supply</text>
+    <text x="1000" y="338" font-size="22" font-weight="700" fill="#40498e">Demand</text>
+    <text x="1043" y="263" text-anchor="middle" font-size="20" font-weight="700" fill="#0b2a3c">the gap</text>
+
+    <circle cx="882" cy="142" r="18" fill="#0b2a3c"/>
+    <text x="882" y="149" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">3</text>
+    <text font-size="28" font-weight="700" fill="#0b2a3c">
+      <tspan x="860" y="414">Shadow pricing weighs</tspan>
+      <tspan x="860" y="446">the trade-off</tspan>
+    </text>
+    <text font-size="20" fill="#4a5b66">
+      <tspan x="860" y="482">Compare what nature supplies</tspan>
+      <tspan x="860" y="507">with what people demand</tspan>
+    </text>
+  </g>
+
+  <!-- Chevrons between beats -->
+  <g fill="none" stroke="#9ca3af" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M433,233 l14,12 l-14,12"/>
+    <path d="M833,233 l14,12 l-14,12"/>
+  </g>
+
+  <!-- ============ BOTTOM BAR: arrow off the slide ============ -->
+  <path id="bar" d="M60,560 H1170 L1280,605 L1170,650 H60 Z" fill="#0b2a3c"/>
+  <text x="615" y="615" text-anchor="middle" font-size="30" font-weight="600" fill="#ffffff">First, we need a baseline: what does each ecosystem supply?</text>
+
+  <text x="60" y="698" font-size="14" fill="#6b7280">Panels 2 and 3 are illustrative, not data. Slide 1 carries the numbers.</text>
+</svg>
