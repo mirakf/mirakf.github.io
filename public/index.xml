@@ -6,8 +6,15 @@
     <description>Recent content on Mira Kelly-Fair</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 14 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 16 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>User Guide &amp; Application Use Cases</title>
+      <link>http://localhost:1313/ecodynamics-guide/</link>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/ecodynamics-guide/</guid>
+      <description>Step-by-step workflows and scenario guides for exploring the Belize EcoDynamics Explorer and Belize Ecosystem Atlas.</description>
+    </item>
     <item>
       <title>Mapping and Valuing Ecosystem Services in Belize at Pardee Center Fall Welcome Reception</title>
       <link>http://localhost:1313/posts/pardee_oct15/</link>
@@ -16,7 +23,7 @@
       <description>Presenting at Pardee Center Fall Welcome Reception</description>
     </item>
     <item>
-      <title>Upcoming Presentation at Pardee Center on October 15, 2026</title>
+      <title>Upcoming Presentation at Pardee Center on October 14, 2026</title>
       <link>http://localhost:1313/posts/upcoming-pardee/</link>
       <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/upcoming-pardee/</guid>

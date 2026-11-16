@@ -31,7 +31,7 @@ margin:20px 0;">
   <div style="background:#ffffff; border:1px solid #e0e0e0; 
   border-radius:8px; padding:20px; flex:1; min-width:250px;">
     <div style="font-size:1.5em; margin-bottom:10px;">🌍</div>
-    <strong>The Belize Ecosystem Atlas</strong>
+    <strong>The Belize EcoDynamics Explorer</strong>
     <p style="font-size:0.9em; margin-top:8px;">An annually updatable 
     open ecosystem mapping framework for Belize spanning 2015–2026. 
     Built in Google Earth Engine using XGBoost machine learning across 
