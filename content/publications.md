@@ -11,6 +11,30 @@ how do we measure, map, and protect what nature provides to people?
 
 ---
 
+## 💾 Datasets & Software
+
+I am committed to open science. All datasets and software produced 
+as part of my research are freely available for download, reuse, 
+and adaptation.
+
+---
+
+**[The Belize Ecosystem Atlas: Annual Ecosystem Maps, Input Layers, 
+and Codebase for Belize, 2015–2026](https://doi.org/10.5281/zenodo.23846392)**  
+Kelly-Fair, M., Gopal, S., & Koch, M. (2026)  
+*Dataset & Software — Boston University*
+
+💡 Twelve annual ecosystem maps of Belize classifying 26 distinct 
+terrestrial, coastal, and marine ecosystem types at 30-meter resolution, 
+including all input layers and the complete Google Earth Engine and R 
+codebase needed to reproduce the outputs.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23846392.svg)](https://doi.org/10.5281/zenodo.23846392)
+
+*🌿 Ecosystem Mapping · 🗺️ Remote Sensing · ⭐ Lead Developer*
+
+---
+
 ## 📄 Peer-Reviewed Publications
 
 **[Mapping Knowledge and Stakeholder Engagement in Mangrove Ecosystem 

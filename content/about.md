@@ -70,6 +70,8 @@ some of the best botanists and ecologists in the region.
 — Committee Member, Biology, Tufts University
 - **[Dr. Nathan Phillips](https://www.bu.edu/earth/profiles/nathan-phillips/)** 
 — Committee Member, Earth and Environment, Boston University
+- **[Louis Pena](https://wildearthallies.org/voices-louis-pena/)** 
+— Affiliate Research Partner, Wild Earth Allies
 - **[Fabio Buitrago](https://www.bu.edu/biology/people/profiles/fabio-buitrago/)** 
 — Fellow NSF-Strong Coasts PhD Candidate, Biology, Boston University
 - **[Cat Hauser](https://www.bu.edu/biology/people/profiles/cat-hauser/)** 
