@@ -1,7 +1,7 @@
 ---
-title: "The Belize Ecosystem Atlas"
+title: "The Belize Ecodynamics Explorer"
 layout: "single"
-url: "/belize-ecosystem-atlas"
+url: "/belize-ecodynamics-explorer"
 summary: "An annually updatable open ecosystem mapping framework for Belize"
 ---
 
@@ -44,6 +44,31 @@ across more than a decade of environmental change.
 
 ---
 
+## 🌍 Explore the Data Interactively
+
+The **Belize EcoDynamics Explorer** web application is the interactive companion to the 
+Belize Ecosystem Atlas. It lets you explore all 26 ecosystem types across 
+the full 2015–2026 time series directly in your browser — toggle between 
+years, zoom into specific regions, and visualize how Belize's landscapes 
+have shifted over more than a decade.
+
+<div style="text-align:center; margin:30px 0;">
+  <a href="https://ee-mirakf-s25.projects.earthengine.app/view/belize-ecodynamics-explorer" 
+  style="background:#2d6a4f; color:white; padding:14px 32px; 
+  border-radius:6px; text-decoration:none; font-size:1.1em; 
+  font-weight:bold;">🌍 Launch Belize EcoDynamics Explorer</a>
+</div>
+
+*Belize EcoDynamics Explorer runs entirely in your browser via Google Earth Engine — 
+no download or installation required.*
+
+---
+
+<img src="/gee_preview.png" alt="Belize EcoDynamics Explorer Preview">
+
+---
+
+
 ## 🗺️ Why This Atlas Needed to Exist
 
 Belize has experienced accelerating urbanization, agricultural expansion, 
@@ -63,30 +88,6 @@ Belizean agencies, researchers, and conservation organizations direct
 access to current ecosystem data. This framework is also designed as a 
 transferable template for other tropical countries facing similar 
 mapping gaps.
-
----
-
-## 🌍 Explore the Data Interactively
-
-The **Belize EcoDynamics Explorer** web application is the interactive companion to the 
-Belize Ecosystem Atlas. It lets you explore all 27 ecosystem types across 
-the full 2015–2026 time series directly in your browser — toggle between 
-years, zoom into specific regions, and visualize how Belize's landscapes 
-have shifted over more than a decade.
-
-<div style="text-align:center; margin:30px 0;">
-  <a href="https://ee-mirakf-s25.projects.earthengine.app/view/belize-ecosystems" 
-  style="background:#2d6a4f; color:white; padding:14px 32px; 
-  border-radius:6px; text-decoration:none; font-size:1.1em; 
-  font-weight:bold;">🌍 Launch Belize EcoDynamics Explorer</a>
-</div>
-
-*Belize EcoDynamics Explorer runs entirely in your browser via Google Earth Engine — 
-no download or installation required.*
-
----
-
-<img src="/gee_preview.png" alt="Belize EcoDynamics Explorer Preview">
 
 ---
 
