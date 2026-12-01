@@ -39,7 +39,7 @@ buildExpired = false
     imageTitle = "Mira Kelly-Fair"
 
     [[params.profileMode.buttons]]
-      name = "🌍 Belize Ecosystem Explorer"
+      name = "🌍 Belize Ecodynamics Explorer"
       url = "/belize-ecodynamics-explorer/"
 
     [[params.profileMode.buttons]]
