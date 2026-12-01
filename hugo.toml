@@ -40,7 +40,7 @@ buildExpired = false
 
     [[params.profileMode.buttons]]
       name = "🌍 Belize Ecodynamics Explorer"
-      url = "/belize-ecodynamics-explorer/"
+      url = "https://ee-mirakf-s25.projects.earthengine.app/view/belize-ecodynamics-explorer"
 
     [[params.profileMode.buttons]]
       name = "📄 Publications"
@@ -88,8 +88,8 @@ buildExpired = false
 
 [[menu.main]]
   identifier = "atlas"
-  name = "Belize Ecosystem Atlas 🌍"
-  url = "/belize-ecosystem-atlas/"
+  name = "Belize Ecodynamics Explorer 🌍"
+  url = "/belize-ecodynamics-explorer/"
   weight = 30
 
 [[menu.main]]

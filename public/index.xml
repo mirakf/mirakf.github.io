@@ -105,10 +105,10 @@
       <description>Data request received</description>
     </item>
     <item>
-      <title>The Belize Ecosystem Atlas</title>
-      <link>http://localhost:1313/belize-ecosystem-atlas/</link>
+      <title>The Belize Ecodynamics Explorer</title>
+      <link>http://localhost:1313/belize-ecodynamics-explorer/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/belize-ecosystem-atlas/</guid>
+      <guid>http://localhost:1313/belize-ecodynamics-explorer/</guid>
       <description>An annually updatable open ecosystem mapping framework for Belize</description>
     </item>
     <item>
