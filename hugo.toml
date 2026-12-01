@@ -2,7 +2,7 @@ baseURL = "https://mirakf.github.io/"
 title = "Mira Kelly-Fair"
 paginate = 5
 theme = "PaperMod"
-googleAnalytics= "G-JVHMSTNCF6"
+googleAnalytics = "G-JVHMSTNCF6"
 
 enableRobotsTXT = true
 enableEmoji = true
@@ -14,6 +14,13 @@ buildExpired = false
   disableXML = true
   minifyOutput = true
 
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
 [params]
   env = "production"
   title = "Mira Kelly-Fair"
@@ -23,11 +30,17 @@ buildExpired = false
   defaultTheme = "auto"
   disableThemeToggle = false
 
-  ShowReadingTime = false
+  ShowReadingTime = true
   ShowShareButtons = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
+  ShowToc = true
+  ShowRssButtonInSectionTermList = true
+
+  [params.cover]
+    linkFullImages = true
+    responsiveImages = true
 
   [params.profileMode]
     enabled = true
@@ -39,7 +52,7 @@ buildExpired = false
     imageTitle = "Mira Kelly-Fair"
 
     [[params.profileMode.buttons]]
-      name = "🌍 Belize Ecodynamics Explorer"
+      name = "🌍 Belize EcoDynamics Explorer"
       url = "https://ee-mirakf-s25.projects.earthengine.app/view/belize-ecodynamics-explorer"
 
     [[params.profileMode.buttons]]
@@ -49,10 +62,6 @@ buildExpired = false
     [[params.profileMode.buttons]]
       name = "💼 Work With Me"
       url = "/opportunities/"
-
-  [params.cover]
-    linkFullImages = true
-    responsiveImages = true
 
   [[params.socialIcons]]
     name = "github"
@@ -88,7 +97,7 @@ buildExpired = false
 
 [[menu.main]]
   identifier = "atlas"
-  name = "Belize Ecodynamics Explorer 🌍"
+  name = "Belize EcoDynamics Explorer 🌍"
   url = "/belize-ecodynamics-explorer/"
   weight = 30
 
@@ -109,22 +118,3 @@ buildExpired = false
   name = "CV"
   url = "/cv.pdf"
   weight = 60
-
-# Add under [params]:
-  ShowReadingTime = true
-  ShowShareButtons = true
-  ShowPostNavLinks = true
-  ShowBreadCrumbs = true
-  ShowCodeCopyButtons = true
-  ShowToc = true
-  ShowRssButtonInSectionTermList = true
-
-# Add taxonomy for tags:
-[taxonomies]
-  tag = "tags"
-  category = "categories"
-
-# Add pagination for posts:
-[outputs]
-  home = ["HTML", "RSS", "JSON"]
-
